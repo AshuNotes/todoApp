@@ -1,0 +1,12 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+
+ <g>
+  <title>Layer 1</title>
+  <line stroke-dasharray="5,5" stroke-width="2" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_1" y2="506.79999" x2="550.39999" y1="73.8" x1="104.39999" stroke="#000" fill="none"/>
+  <line stroke-dasharray="5,5" stroke-width="2" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_2" y2="509.30285" x2="729.90284" y1="27.8" x1="248.39999" stroke="#000" fill="none"/>
+  <line stroke-dasharray="5,5" stroke-width="2" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_3" y2="550.45754" x2="403.05754" y1="187.8" x1="40.39999" stroke="#000" fill="none"/>
+  <line stroke-dasharray="5,5" stroke-width="2" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_4" y2="611.33537" x2="210.86461" y1="183.8" x1="638.39999" stroke="#000" fill="none"/>
+  <line stroke-dasharray="5,5" stroke-width="2" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_5" y2="605.04591" x2="158.15408" y1="168.8" x1="594.39999" stroke="#000" fill="none"/>
+  <line stroke-dasharray="5,5" stroke-width="2" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_6" y2="491.69028" x2="28.5097" y1="99.8" x1="420.39999" stroke="#000" fill="none"/>
+ </g>
+</svg>
